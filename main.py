@@ -11,14 +11,12 @@ always writes the same bytes.
 import os
 import sys
 
-ENTRY = """High-Protein Donuts (1 kg flour, about 24)
-Mix: 1000 g high-protein flour, 12 g instant yeast, 100 g sugar, 10 g salt, 2 eggs, 480 ml warm milk, 80 g soft butter.
-Knead 10-12 min until smooth and elastic and it passes the windowpane test; rest 15 min.
-Proof 60-90 min at 26\u00b0C until doubled.
-Roll 1.5 cm thick, cut rings, proof 30 min until puffy and slow to spring back.
-Fry at 175\u00b0C, 60-90 s per side, until golden.
-Toppings: (1) Vanilla glaze: 200 g icing sugar, 3 tbsp milk, 1 tsp vanilla. (2) Cinnamon sugar: 100 g sugar, 2 tsp cinnamon, toss warm.
-Tips: (1) Keep oil 170-180\u00b0C with a thermometer; cool oil makes greasy donuts. (2) Don't crowd the pot; fry 3-4 at a time. (3) Drain on a wire rack, not paper, so the crust stays crisp."""
+ENTRY = """CRISP OUTSIDE, CLOUD INSIDE — 1 kg high-protein flour, about 26
+A shattering golden crust, a steamy vanilla-scented crumb — pillowy, not bready. That is strong flour, rested and fried right.
+1000 g high-protein flour, 520 ml warm milk, 2 eggs, 90 g butter, 110 g sugar, 10 g instant yeast, 15 g salt.
+Mix flour and milk; rest 20 minutes. Add the rest; knead 10-12 minutes until silky. Proof 60-75 minutes at 27°C until doubled. Roll 1.2 cm thick, cut 8 cm rings, proof 30 minutes until puffy. Fry at 175°C, 60-75 seconds a side, until deep golden.
+Vanilla-bean glaze: 180 g icing sugar, 3 tbsp milk, 1 tsp vanilla — it sets into a thin sweet shell. Brown-butter cinnamon sugar: toss warm donuts in 30 g melted butter, then in 120 g sugar with 2 tsp cinnamon.
+Tips: (1) Hold oil at 175-180°C with a thermometer; cool oil makes greasy donuts. (2) Fry 3-4 at a time so the oil stays hot and the rings rise fully. (3) Eat within hours, or warm briefly — the crumb stays soft longest on a rack."""
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
